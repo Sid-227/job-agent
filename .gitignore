@@ -1,0 +1,6 @@
+.venv/
+resume.txt
+job.txt
+cover_letter_output.md
+__pycache__/
+*.pyc
